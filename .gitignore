@@ -1,0 +1,10 @@
+work/
+outputs/
+__pycache__/
+*.py[cod]
+*.blend*
+*.mp4
+*.mov
+.env*
+.venv/
+我的密钥.txt
